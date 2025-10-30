@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    color: #111;
+    background: #f6f7fb;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 2rem 1rem;
+}
+
+header,
+#status,
+#promptSection,
+#inputSection,
+#results,
+footer {
+    width: min(900px, 95vw);
+}
+
+header h1 {
+    margin: 0 0 .25rem;
+    font-size: 2rem;
+}
+
+.tagline {
+    color: #555;
+    margin: 0;
+}
+
+#status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.timer {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.controls {
+    display: flex;
+    gap: .5rem;
+}
+
+.controls button {
+    border: none;
+    padding: .6rem 1rem;
+    border-radius: .75rem;
+    background: #2f6fed;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform .05s ease, box-shadow .2s ease, background .2s ease;
+    box-shadow: 0 4px 12px rgba(47, 111, 237, .25);
+}
+
+.controls button:hover {
+    filter: brightness(1.05);
+}
+
+.controls button:active {
+    transform: translateY(1px);
+}
+
+.prompt {
+    font-size: 1.4rem;
+    line-height: 1.7;
+    background: white;
+    padding: 1rem 1.25rem;
+    border-radius: .75rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .06);
+    min-height: 4.5rem;
+}
+
+#typed {
+    width: 100%;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    padding: .9rem 1rem;
+    border-radius: .75rem;
+    border: 2px solid #e0e3eb;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, .04) inset;
+}
+
+#typed:focus {
+    border-color: #2f6fed;
+    box-shadow: 0 0 0 3px rgba(47, 111, 237, .15);
+}
+
+#results {
+    background: white;
+    border-radius: .75rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .06);
+    padding: 1rem 1.25rem;
+}
+
+#results ul {
+    margin: 0;
+    padding-left: 1rem;
+}
+
+#results li {
+    margin: .35rem 0;
+}
+
+.visually-hidden {
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
